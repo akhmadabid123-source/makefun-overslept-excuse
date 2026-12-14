@@ -1,4 +1,4 @@
-# Makeup Sleep
+# The Rehearsal Counted
 
 [![make.fun bounty](https://make.fun/badge/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7)
 [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7/akhmadabid123-source/makefun-overslept-excuse/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7)
@@ -15,9 +15,8 @@ Run it with Python 3:
 python3 main.py
 ```
 
-The excuse is deterministic: a sleep app flunked last night at 61, so
-the only responsible move was staying in bed for makeup sleep until
-the grade reached a passing 70. No alarm was harmed; the transcript
-was simply incomplete.
+The excuse is deterministic: waking up at 6:00 was rehearsed three
+times in the author's head, the third take was nailed, and the
+rehearsal counted. Opening night, regrettably, was also the matinee.
 
 MIT licensed. An original entry for the make.fun overslept-excuse bounty.

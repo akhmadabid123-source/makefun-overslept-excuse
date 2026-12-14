@@ -7,8 +7,8 @@ Deterministic: the same line on every run.
 import os
 
 ENTRY = (
-    "My sleep app flunked last night at 61, so I stayed in bed for makeup "
-    "sleep until my grade reached a passing 70."
+    "I rehearsed waking up at 6:00 three times in my head, nailed the "
+    "third take, and the rehearsal counted."
 )
 
 
